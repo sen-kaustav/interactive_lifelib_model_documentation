@@ -1,0 +1,10 @@
+[project]
+name = "interactive-lifelib-model-documentation"
+version = "0.1.0"
+description = "Interactive documentation for lifelib actuarial models"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "lifelib>=0.17.6",
+    "pandas>=3.1.2",
+]
