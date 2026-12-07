@@ -1,22 +1,7 @@
-# interactive_lifelib_model_documentation
+# Interactive documentation for `lifelib` models
 
-Interactive documentation for [lifelib](https://lifelib.io) actuarial models.
+This is an experimental project to create interactive documentation to help new users understand the cashflow models in the [lifelib](https://lifelib.io/index.html) python library.
 
-## Setup
+Currently comprises of the following models: 
 
-```
-uv sync
-```
-
-## Models
-
-`models/MYGA_US_S` is the multi-year guaranteed annuity model from lifelib 0.17.6
-(`libraries/uslib/products/fixed_deferred_annuity`). The CSV files in `models/` are its
-input tables; the model reads them from its parent folder, so keep them together.
-
-```
-uv run python -c "import modelx as mx; m = mx.read_model('models/MYGA_US_S'); print(m.Projection[1].result_cf().head(12))"
-```
-
-The contents of `models/` are copied from lifelib under the MIT licence
-(`models/LICENSE-lifelib.txt`).
+* Fixed Deferred Annuity (MYGA) - WIP
